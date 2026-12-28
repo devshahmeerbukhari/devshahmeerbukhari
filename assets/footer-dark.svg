@@ -7,12 +7,6 @@
       <stop offset="0.75" stop-color="#22D3EE"/>
       <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-      <linearGradient id="neonSweep" x1="0.5" y1="0.5" x2="1199.5" y2="0.5" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
-      <stop offset="18%" stop-color="#22D3EE" stop-opacity="1"/>
-      <stop offset="82%" stop-color="#22D3EE" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.75"/>
-</linearGradient>
       <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
@@ -22,9 +16,32 @@
     </filter>
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#E2E8F0" stroke-width="1" fill="none" opacity="0.5"/>
-    <rect x="0.5" y="0.5" width="1199" height="89" rx="12" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="700 1855" opacity="0.22" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="2555" dur="6s" repeatCount="indefinite"/></rect>
-    <rect x="0.5" y="0.5" width="1199" height="89" rx="12" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-dasharray="460 2095" opacity="0.45" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="2555" dur="6s" repeatCount="indefinite"/></rect>
-    <rect x="0.5" y="0.5" width="1199" height="89" rx="12" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-dasharray="260 2295" opacity="1.0" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="2555" dur="6s" repeatCount="indefinite"/></rect>
+    <g filter="url(#glow)" fill="none" stroke-linecap="round">
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#6366F1" stroke-width="2.0" stroke-dasharray="766.6 1788.8" opacity="0.027"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#5B74F1" stroke-width="2.13" stroke-dasharray="713.1 1842.3" opacity="0.042"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#5381F0" stroke-width="2.25" stroke-dasharray="661.2 1894.2" opacity="0.051"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#4B8EF0" stroke-width="2.37" stroke-dasharray="610.9 1944.5" opacity="0.058"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#449BF0" stroke-width="2.49" stroke-dasharray="562.3 1993.1" opacity="0.065"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#3CA7EF" stroke-width="2.6" stroke-dasharray="515.4 2040.0" opacity="0.071"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#35B3EF" stroke-width="2.71" stroke-dasharray="470.1 2085.3" opacity="0.078"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#2FBEEF" stroke-width="2.82" stroke-dasharray="426.6 2128.8" opacity="0.085"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#28C9EE" stroke-width="2.93" stroke-dasharray="384.8 2170.6" opacity="0.092"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#22D3EE" stroke-width="3.04" stroke-dasharray="344.8 2210.6" opacity="0.1"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#2FD7F0" stroke-width="3.14" stroke-dasharray="306.6 2248.8" opacity="0.109"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#3BDBF2" stroke-width="3.23" stroke-dasharray="270.3 2285.1" opacity="0.119"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#46DEF4" stroke-width="3.33" stroke-dasharray="235.9 2319.5" opacity="0.13"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#51E1F6" stroke-width="3.42" stroke-dasharray="203.5 2351.9" opacity="0.143"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#5BE4F7" stroke-width="3.51" stroke-dasharray="173.0 2382.4" opacity="0.158"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#65E7F9" stroke-width="3.59" stroke-dasharray="144.7 2410.7" opacity="0.176"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#7BEBFA" stroke-width="3.67" stroke-dasharray="118.4 2437.0" opacity="0.198"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#93EFFB" stroke-width="3.75" stroke-dasharray="94.4 2461.0" opacity="0.226"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#A9F2FC" stroke-width="3.82" stroke-dasharray="72.6 2482.8" opacity="0.263"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#BCF6FD" stroke-width="3.88" stroke-dasharray="53.3 2502.1" opacity="0.313"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#CDF8FD" stroke-width="3.94" stroke-dasharray="36.4 2519.0" opacity="0.385"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#DBFAFE" stroke-width="4.0" stroke-dasharray="22.3 2533.1" opacity="0.497"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#E7FCFF" stroke-width="4.04" stroke-dasharray="11.2 2544.2" opacity="0.692"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="0.5" y="0.5" width="1199" height="89" rx="12" stroke="#EFFDFF" stroke-width="4.08" stroke-dasharray="3.5 2551.9" opacity="1.0"><animate attributeName="stroke-dashoffset" from="0" to="2555.4" dur="6s" repeatCount="indefinite"/></rect>
+    </g>
 
 
   <path d="M0 62C170 88 330 38 520 54C710 70 860 24 1030 42C1110 51 1160 56 1200 48" stroke="url(#line)" stroke-width="2"/>
